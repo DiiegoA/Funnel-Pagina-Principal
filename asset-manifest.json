@@ -1,0 +1,16 @@
+{
+  "brand": "LG Electrónica",
+  "palette": {
+    "primaryRed": "#D71920",
+    "white": "#FFFFFF",
+    "charcoal": "#222831",
+    "softGray": "#F6F7F9",
+    "lightRed": "#FFF5F5"
+  },
+  "purpose": "Asset pack extraído y recreado desde el mockup de la página principal para construir la landing web del funnel local de emergencia.",
+  "recommendedUsage": {
+    "svgIcons": "Usar preferiblemente los SVG para nitidez, accesibilidad y menor peso.",
+    "webpImages": "Usar WebP en producción con PNG como respaldo.",
+    "altText": "Agregar textos alternativos descriptivos en cada imagen cuando se codifique la página."
+  }
+}
